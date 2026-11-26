@@ -1,0 +1,16 @@
+/build/
+/build_debug/
+/build_release/
+/build_package/
+/runtime/
+/.qt/
+/.qtc_clangd/
+*.user
+*.autosave
+*.db
+*.db-shm
+*.db-wal
+*.png
+*.log
+/debug.gdb
+

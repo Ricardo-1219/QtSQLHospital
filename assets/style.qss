@@ -1,0 +1,147 @@
+* {
+    font-family: "Microsoft YaHei UI", "Segoe UI";
+    font-size: 14px;
+    color: #1f2937;
+}
+
+QMainWindow, QWidget#RootWidget {
+    background: #f4f7fb;
+}
+
+QFrame#TopBar {
+    background: #ffffff;
+    border-bottom: 1px solid #dfe6ef;
+}
+
+QLabel#PageTitle {
+    font-size: 19px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+QLabel#MutedLabel {
+    color: #64748b;
+}
+
+QLabel#ErrorLabel {
+    color: #b42318;
+    min-height: 24px;
+}
+
+QLabel#StudentLabel {
+    color: #64748b;
+    font-size: 13px;
+}
+
+QPushButton, QToolButton {
+    min-height: 36px;
+    padding: 0 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+QPushButton:hover, QToolButton:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+}
+
+QPushButton:pressed, QToolButton:pressed {
+    background: #eef2f7;
+}
+
+QPushButton#PrimaryButton {
+    color: #ffffff;
+    background: #2563eb;
+    border-color: #2563eb;
+    font-weight: 600;
+}
+
+QPushButton#PrimaryButton:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+QPushButton#DangerButton {
+    color: #b42318;
+    border-color: #fecaca;
+    background: #fff7f6;
+}
+
+QToolButton#BackButton, QToolButton#LogoutButton {
+    min-width: 40px;
+    max-width: 40px;
+    padding: 0;
+    font-size: 22px;
+}
+
+QLineEdit, QComboBox, QDateEdit, QSpinBox, QDoubleSpinBox {
+    min-height: 36px;
+    padding: 0 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #ffffff;
+    selection-background-color: #bfdbfe;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus,
+QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 1px solid #2563eb;
+}
+
+QTableView {
+    background: #ffffff;
+    alternate-background-color: #f8fafc;
+    border: 1px solid #dbe3ee;
+    border-radius: 9px;
+    gridline-color: #e8edf4;
+    selection-background-color: #dbeafe;
+    selection-color: #0f172a;
+}
+
+QHeaderView::section {
+    background: #e9eff7;
+    color: #334155;
+    border: none;
+    border-right: 1px solid #d6deea;
+    border-bottom: 1px solid #d6deea;
+    padding: 9px 8px;
+    font-weight: 600;
+}
+
+QToolButton#MenuCard {
+    min-width: 220px;
+    min-height: 146px;
+    padding: 18px;
+    border: 1px solid #dbe3ee;
+    border-radius: 15px;
+    background: #ffffff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+QToolButton#MenuCard:hover {
+    border-color: #93c5fd;
+    background: #f8fbff;
+}
+
+QFrame#LoginCard, QFrame#ContentCard {
+    background: #ffffff;
+    border: 1px solid #e1e8f1;
+    border-radius: 16px;
+}
+
+QLabel#WelcomeTitle {
+    font-size: 28px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+QDialog {
+    background: #f4f7fb;
+}
+
+QMessageBox {
+    background: #ffffff;
+}
+
